@@ -1,0 +1,35 @@
+{
+  "alerts": [
+    {
+      "product_id": 1,
+      "product_name": "Widget A",
+      "sku": "WID-001",
+      "warehouse_id": 2,
+      "warehouse_name": "Secondary Warehouse",
+      "current_stock": 3,
+      "threshold": 20,
+      "days_until_stockout": 15,
+      "supplier": {
+        "id": 1,
+        "name": "Supplier Corp",
+        "contact_email": "orders@supplier.com"
+      }
+    },
+    {
+      "product_id": 1,
+      "product_name": "Widget A",
+      "sku": "WID-001",
+      "warehouse_id": 1,
+      "warehouse_name": "Main Warehouse",
+      "current_stock": 5,
+      "threshold": 20,
+      "days_until_stockout": 12,
+      "supplier": {
+        "id": 1,
+        "name": "Supplier Corp",
+        "contact_email": "orders@supplier.com"
+      }
+    }
+  ],
+  "total_alerts": 2
+}
